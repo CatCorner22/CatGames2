@@ -40,18 +40,9 @@ function tone(freq: number, duration: number, type: OscillatorType = "sine", gai
   osc.stop(now + duration + 0.02);
 }
 
-export function playPop() {
-  tone(520, 0.12, "triangle", 0.03);
-  tone(780, 0.08, "sine", 0.02);
-}
-
 export function playSoftChime() {
   tone(392, 0.18, "sine", 0.025);
   setTimeout(() => tone(523, 0.2, "sine", 0.02), 60);
-}
-
-export function playTap() {
-  tone(240, 0.06, "sine", 0.02);
 }
 
 /**
@@ -138,8 +129,6 @@ export function playScore(game: GameId) {
       note(523, 0.14, "triangle", 0.024); note(784, 0.18, "sine", 0.016, 90); break;
     case "walle": // walle's catches use the spatial trill in-game; centered here
       playTrill(0); break;
-    default:
-      playTap();
   }
 }
 
