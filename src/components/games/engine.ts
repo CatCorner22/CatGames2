@@ -91,7 +91,6 @@ export class KittenGameEngine {
   setSettings(s: GameSettings) { this.settings = s; }
   setGame(id: GameId) { this.game = id; this.reset(); }
   setPointer(p: Partial<PointerState>) { Object.assign(this.pointer, p); }
-  getScore() { return this.score; }
 
   resize() {
     const parent = this.canvas.parentElement;
